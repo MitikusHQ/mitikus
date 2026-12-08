@@ -12,63 +12,41 @@ const PLANS = [
     forWhom:  'Prueba con un proyecto real antes de decidir.',
     cta:      'Empezar gratis',
     ctaHref:  '/sign-up',
-    features: ['1 usuario', '1 workspace', 'Studio completo', 'Arkos IA (limitado)', '5 misiones activas', 'Soporte por email'],
+    features: ['1 usuario', '1 workspace', 'Studio completo', 'Arkos IA — 20 consultas', '5 misiones activas', 'Soporte por email'],
   },
   {
-    name:     'Autónomo',
+    name:     'Solo',
     monthly:  29,
-    annual:   26,
+    annual:   23,
     label:    null,
     period:   '/mes',
-    forWhom:  'Autónomo o profesional independiente que trabaja solo.',
+    forWhom:  'Autónomos y profesionales independientes.',
     cta:      'Contratar',
     ctaHref:  '/sign-up',
-    features: ['1 usuario', '1 workspace', 'Studio completo', 'Arkos IA', 'Misiones ilimitadas', 'Firma digital OTP', 'Facturación + fiscal', 'Soporte por email'],
+    features: ['1 usuario', '1 workspace', 'Studio completo', 'Arkos IA — 50 consultas/mes', 'Misiones ilimitadas', 'Firma digital OTP', 'Facturación + Verifactu', 'Soporte por email'],
   },
   {
-    name:     'Starter',
-    monthly:  39,
-    annual:   35,
-    label:    null,
-    period:   '/mes',
-    forWhom:  'Profesionales independientes o equipos pequeños de hasta 2 personas.',
-    cta:      'Contratar',
-    ctaHref:  '/sign-up',
-    features: ['Hasta 2 usuarios', '1 workspace', 'Studio completo', 'Arkos IA', 'Misiones ilimitadas', 'Firma digital OTP', 'Soporte por email'],
-  },
-  {
-    name:        'Professional',
-    monthly:     149,
-    annual:      134,
+    name:        'Equipo',
+    monthly:     89,
+    annual:      71,
     label:       null,
     period:      '/mes',
-    forWhom:     'Equipos de hasta 15 personas con todas las herramientas.',
+    forWhom:     'Equipos de hasta 8 personas que trabajan juntos.',
     cta:         'Contratar',
     ctaHref:     '/sign-up',
     highlighted: true,
-    features:    ['Hasta 15 usuarios', '3 workspaces', 'Studio completo', 'Arkos IA avanzado', 'Misiones + Flujos', 'Firma digital OTP', 'Historial de auditoría', 'Soporte prioritario'],
+    features:    ['Hasta 8 usuarios', '1 workspace', 'Studio completo', 'Arkos IA — 500 consultas/mes', 'Misiones ilimitadas', 'Firma digital OTP', 'Facturación + Verifactu', 'Soporte prioritario'],
   },
   {
-    name:     'Business',
-    monthly:  349,
-    annual:   314,
+    name:     'Empresa',
+    monthly:  249,
+    annual:   199,
     label:    null,
     period:   '/mes',
-    forWhom:  'Empresas en crecimiento, varios equipos o sedes.',
+    forWhom:  'Empresas con múltiples equipos o sedes.',
     cta:      'Contratar',
     ctaHref:  '/sign-up',
-    features: ['Hasta 50 usuarios', '10 workspaces', 'Todo lo de Professional', 'Analytics avanzados', 'Soporte dedicado'],
-  },
-  {
-    name:     'Enterprise',
-    monthly:  null,
-    annual:   null,
-    label:    'A medida',
-    period:   '',
-    forWhom:  'SSO, integraciones personalizadas o condiciones específicas.',
-    cta:      'Hablar con nosotros',
-    ctaHref:  '/sign-up',
-    features: ['Usuarios a medida', 'Workspaces a medida', 'Todo lo de Business', 'SSO empresarial', 'Integraciones a medida', 'SLA garantizado', 'Gestor de cuenta'],
+    features: ['Usuarios ilimitados', 'Múltiples workspaces', 'Studio completo', 'Arkos IA ilimitado', 'Misiones ilimitadas', 'Firma digital OTP', 'Facturación + Verifactu', 'SSO empresarial', 'Soporte dedicado'],
   },
 ]
 
@@ -106,7 +84,7 @@ export function PricingSection() {
           Anual
         </span>
         <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">
-          −10%
+          −20%
         </span>
       </div>
 
